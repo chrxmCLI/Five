@@ -51,6 +51,10 @@ The app stores the token in the device Keychain. The widget and share extension 
 
 Run `swift test` on macOS 15 or newer for the package tests. Run **Product → Test** on an iPhone simulator for the UI tests. The [contributing guide](CONTRIBUTING.md) explains the project structure, how to regenerate the Xcode project and what to include in a pull request.
 
+## AI-assisted development
+
+I used AI tools to help write, test and review the Swift code for Five. The app works without an AI provider. If you request an article summary, Five sends the request to your own OpenTodo Read server, which uses the provider you configured there.
+
 ## License and credits
 
 Original client code is available under the [MIT License](LICENSE). The third-party assets below retain their respective licenses.
