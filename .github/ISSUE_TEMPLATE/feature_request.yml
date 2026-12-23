@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement to reading on iPhone.
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Tell us where you start and what gets in the way. Use fictional examples.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would you like it to work?
+      description: Mention whether you need it offline or already use it in the Read web app.
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+// Copy to Local.xcconfig and replace the example values for device builds.
+DEVELOPMENT_TEAM = YOURTEAMID
+READER_APP_ID = com.example.yourreader
+// The App Group defaults to group.$(READER_APP_ID).
+// READER_GROUP_ID = group.com.example.sharedreader

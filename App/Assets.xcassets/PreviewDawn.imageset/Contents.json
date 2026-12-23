@@ -1,0 +1,9 @@
+{
+  "images" : [
+    { "filename" : "Dawn-Default.png", "idiom" : "universal" },
+    { "filename" : "Dawn-Dark.png", "idiom" : "universal", "appearances" : [
+      { "appearance" : "luminosity", "value" : "dark" }
+    ] }
+  ],
+  "info" : { "author" : "xcode", "version" : 1 }
+}

@@ -1,0 +1,9 @@
+{
+  "images" : [
+    { "filename" : "Folio-Default.png", "idiom" : "universal" },
+    { "filename" : "Folio-Dark.png", "idiom" : "universal", "appearances" : [
+      { "appearance" : "luminosity", "value" : "dark" }
+    ] }
+  ],
+  "info" : { "author" : "xcode", "version" : 1 }
+}

@@ -1,0 +1,43 @@
+name: Bug report
+description: Help reproduce a problem in the iPhone app.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Remove tokens, server addresses, feed names and personal articles from text and screenshots.
+        Please follow the security policy for suspected vulnerabilities.
+  - type: input
+    id: versions
+    attributes:
+      label: App revision, iOS version and device
+      placeholder: Commit or tag, iOS version, iPhone model or simulator
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Where did this happen?
+      options:
+        - Sample library
+        - Connected to a server
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: server
+    attributes:
+      label: OpenTodo Read version, if connected
+      description: Version number only.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: If possible, start with the sample library and name the first screen you open.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+// Simulator defaults. Personal overrides belong in Local.xcconfig.
+READER_DISPLAY_NAME = Five
+READER_APP_ID = org.example.readmobile
+READER_GROUP_ID = group.$(READER_APP_ID)
+#include? "Local.xcconfig"
